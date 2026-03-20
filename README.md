@@ -39,3 +39,27 @@ Version 1.5  (Release date 2021/09/27)
 
 Version 1.2 (Release date 2021/06/27)
 - original open source files
+
+ESP32 PORT (MINIMAL)
+
+A minimal ESP32 firmware port is included at:
+`Adruino IDE Code for controller/rampage_navigator_esp32_v1.0/rampage_navigator_esp32_v1.0.ino`
+
+What changed in this port:
+- Removed external Adafruit Bluefruit SPI dependency
+- Replaced Bluefruit AT commands with native ESP32 BLE HID keyboard/media keys
+- Replaced 32u4-centric ADC handling with ESP32 ADC scaling
+- Added a default ESP32 GPIO map (update these constants to match your PCB)
+
+Arduino IDE setup:
+- Board package: `esp32` by Espressif
+- Board target: any BLE-capable ESP32 board
+- Libraries:
+  - `HijelHID_BLEKeyboard` (`HijelHID_BLEKeyboard.h`)
+  - `NimBLE-Arduino`
+
+Default ESP32-C3 SuperMini pin map in the new sketch:
+- `button1=3`, `button2=4`, `button3=5`, `button4=6`, `button5=7`
+- `button6=8`, `button7=10`, `modeSelect=1`
+- `ledGREEN=20`, `ledRED=21`
+- `VBATPIN=0` (ADC)
