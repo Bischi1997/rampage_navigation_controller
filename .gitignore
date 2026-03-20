@@ -1,0 +1,22 @@
+# OS / file explorer noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arduino / ESP32 build artifacts
+build/
+*.elf
+*.bin
+*.map
+*.hex
+*.eep
+*.obj
+*.o
+*.d
+*.a
+*.so
+*.pyc
+
+# Arduino temporary / export folders
+*.arduino.*
+sketch/
